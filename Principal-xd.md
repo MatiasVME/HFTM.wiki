@@ -1,1 +1,0 @@
-Humanity for the machine es un juego en desarrollo hecho en [Godot Engine 3](https://godotengine.org/) que es una mezcla de RPG, Acción y Estrategia.
