@@ -1,1 +1,1 @@
-Humanity for the machine es un juego en desarrollo hecho en Godot Engine 3 que es una mezcla de RPG, Acción y Estrategia.
+Este es la Wiki de Humanity For The Machine, a la derecha puedes ver los distintos apartados.
