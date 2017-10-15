@@ -24,6 +24,6 @@ Para la codificación se seguirán las [convenciones de la web official de Godot
 
 También se seguirá una estructura similar a esta:
 
-![Estructura de archivos](https://i.imgur.com/x1PAAKN.png)
+![Estructura de archivos](https://i.imgur.com/rM5icY0.png)
 
-_Se separan las imágenes de las escenas y el código fuente ya que las imágenes pueden repetirse en diferentes escenas._
+_Los assets, scripts y escenas estarán juntos. Con excepción los Fonts que se repiten en distintas escenas_
