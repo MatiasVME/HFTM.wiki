@@ -11,7 +11,3 @@ El juego en si es un Top-Down en el cual puede controlar a uno o más personajes
 * Carreras: Gana a tus enemigos en una carrera de autos o tanques, o lo que sea ;-)
 
 _Este proyecto es muy ambicioso tomara su tiempo el desarrollo_
-
-## Indice
-* [Planificación del desarrollo](https://github.com/MatiasVME/HFTM/wiki/Planificaci%C3%B3n-del-desarrollo)
-* [¿Cómo contribuir?](https://github.com/MatiasVME/HFTM/wiki/%C2%BFC%C3%B3mo-contribuir%3F)
