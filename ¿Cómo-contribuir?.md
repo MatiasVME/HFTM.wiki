@@ -16,7 +16,7 @@ _Todavía hay que definir el estilo de música y etc. Se requieren Músicos_
 
 _El juego tendrá uno o varios modos campaña en el cuál se contará una historia así que se requerirá historia y libreto para el juego. Todavía hay que definir un poco la historia y todo._
 
-La historia principal del juego se puede encontrar en [este archivo de google drive](https://docs.google.com/document/d/1xVd_U41-vxysvRGfRWB1NUDtBzobnHJoQfLFQBHcP-Y). Para colaborará con la historia se requiere pedir permiso de escritura a dicho documento.
+La historia principal del juego se puede encontrar en [este archivo de google drive](https://docs.google.com/document/d/1xVd_U41-vxysvRGfRWB1NUDtBzobnHJoQfLFQBHcP-Y). Para colaborar con la historia se requiere pedir permiso de escritura a dicho documento.
 
 ## Programación
 
