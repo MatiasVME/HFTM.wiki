@@ -9,6 +9,8 @@ Al ingresar al grupo de Discord puede preguntar por Matías y indicar que está 
 ## Diseño y ilustración
 _Todavía hay que definir el estilo de arte y etc. Se requieren diseñadores y ilustradores_
 
+Aunque de momento se pueden utilizar placeholder y assets públicos :+1: 
+
 ## Música
 _Todavía hay que definir el estilo de música y etc. Se requieren Músicos_
 
