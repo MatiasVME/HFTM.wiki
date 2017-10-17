@@ -12,4 +12,4 @@ El juego en si es un Top-Down en el cual puede controlar a uno o más personajes
 
 _Este proyecto es muy ambicioso tomara su tiempo el desarrollo_
 
-![Imagen de como se vería el juego](https://i.imgur.com/gpN7j2Z.png)
+![Imagen de como se vería el juego](https://i.imgur.com/KEKcx3e.gif)
