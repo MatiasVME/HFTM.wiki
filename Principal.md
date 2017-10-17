@@ -13,3 +13,34 @@ El juego en si es un Top-Down en el cual puede controlar a uno o más personajes
 _Este proyecto es muy ambicioso tomara su tiempo el desarrollo_
 
 ![Imagen de como se vería el juego](https://i.imgur.com/KEKcx3e.gif)
+
+## Mecánicas
+
+### Controles
+
+w-a-s-d : Movimiento
+
+right-click : Disparar
+
+left-click : Seleccionar
+
+e : recoger o usar
+
+i : inventario
+
+tab : cambiar de jugador
+
+1 - 2 - 3 - 4 - 5 : armas o items de la hotbar
+
+### Modo campaña
+
+El modo campaña consiste en una aventura personalizada para un solo jugador. En este modo pueden haber varias historias alternativas y también algunas historias principales. El jugador podrá elegir una de ellas y jugar.
+
+La historia principal será una mezcla de varias mecánicas por ejemplo algunas:
+
+* Moverse con el personaje principal.
+* Moverse con varios personajes que podrás manejar (máximo 4).
+* Maneja vehículos.
+* Construir.
+* Subir las habilidades, nivel y stats.
+* Encontrar items que podrás utilizar.
