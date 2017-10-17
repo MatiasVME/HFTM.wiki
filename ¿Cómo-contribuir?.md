@@ -6,14 +6,20 @@ También debe de disponer de una cuenta en [HackNPlan](http://hacknplan.com/) pa
 
 Al ingresar al grupo de Discord puede preguntar por Matías y indicar que está interesado en colaborar en el juego HFTM.
 
-## Diseño y ilustración
+## Ilustración y gráficos
+
 De momento se están utilizando [assets de Kenney](https://kenney.nl/assets) y el arte de momento se debe adecuar a ese tipo de assets, top-down, etc.
 
 Si desea colaborar puede trabajar con gráficos vectoriales, siempre y cuando sean similar a los de Kenney.
 
 Aunque no se descarta la posibilidad de utilizar otros tipos de gráficos más personalizados, pero de momento para poder avanzar en el prototipo utilizaremos estos assets.
 
+## Modelado 3D
+
+El modelado 3D no esta descartado, pero se puede usar en pequeñas cosas como por ejemplo en la pantalla de carga del juego se podrán poner un modelo con un texto. Algo así como lo que hace el juego Skyrim. También en el HUD se puede poner la cara de los personajes y podría ser en 3D. Si usted tiene alguna otra idea de como implementar 3D en este tipo de juegos, puede hacerlo saber. 
+
 ## Música
+
 _Todavía hay que definir el estilo de música y etc. Se requieren Músicos_
 
 ## Libreto o historia
