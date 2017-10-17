@@ -7,9 +7,11 @@ También debe de disponer de una cuenta en [HackNPlan](http://hacknplan.com/) pa
 Al ingresar al grupo de Discord puede preguntar por Matías y indicar que está interesado en colaborar en el juego HFTM.
 
 ## Diseño y ilustración
-_Todavía hay que definir el estilo de arte y etc. Se requieren diseñadores y ilustradores_
+De momento se están utilizando [assets de Kenney](https://kenney.nl/assets) y el arte de momento se debe adecuar a ese tipo de assets, top-down, etc.
 
-Aunque de momento se pueden utilizar placeholder y assets públicos :+1: También se requiere de una persona que haga el diseño de niveles.
+Si desea colaborar puede trabajar con gráficos vectoriales, siempre y cuando sean similar a los de Kenney.
+
+Aunque no se descarta la posibilidad de utilizar otros tipos de gráficos más personalizados, pero de momento para poder avanzar en el prototipo utilizaremos estos assets.
 
 ## Música
 _Todavía hay que definir el estilo de música y etc. Se requieren Músicos_
