@@ -6,6 +6,11 @@ Matías Muñoz Espinoza ([Github](https://github.com/MatiasVME) - [Twitter](http
 * Programador
 * Diseño del videojuego
 
+Juan Alberto Lopez Garcia ([Youtube](https://www.youtube.com/channel/UC4f0gCOgv_pbXlq9as_bouw) - [Web](https://nadie.000webhostapp.com/) - [SoundCloud](https://soundcloud.com/clon-art-zion) - [Fanpage](https://www.facebook.com/N-a-D-I-E-%E8%AA%B0%E3%82%82-1543837822527058/))
+* Diseño del videojuego
+* Historia de los niveles y capítulos
+
+
 ## Assets de terceros
 * Kenney ([Web](https://kenney.nl/))
 * Monk ([OpenGameArt](https://opengameart.org/users/monk))
