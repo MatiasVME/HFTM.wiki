@@ -16,3 +16,4 @@ Juan Alberto Lopez Garcia ([Youtube](https://www.youtube.com/channel/UC4f0gCOgv_
 * Monk ([OpenGameArt](https://opengameart.org/users/monk))
 * Buch ([OpenGameArt](https://opengameart.org/users/buch))
 * nicolasnm ([OpenGameArt](https://opengameart.org/users/nickolasnm))
+* Scorpio ([OpenGameArt](https://opengameart.org/users/skorpio))
