@@ -12,8 +12,14 @@ Juan Alberto Lopez Garcia ([Youtube](https://www.youtube.com/channel/UC4f0gCOgv_
 
 
 ## Assets de terceros
+
+### Ilustración
 * Kenney ([Web](https://kenney.nl/))
 * Monk ([OpenGameArt](https://opengameart.org/users/monk))
 * Buch ([OpenGameArt](https://opengameart.org/users/buch))
 * nicolasnm ([OpenGameArt](https://opengameart.org/users/nickolasnm))
 * Scorpio ([OpenGameArt](https://opengameart.org/users/skorpio))
+
+### Música
+* Remaxim ([OpenGameArt](https://opengameart.org/users/remaxim))
+* Clearside ([OpenGameArt](https://opengameart.org/users/clearside))
