@@ -15,7 +15,7 @@ Juan Alberto Lopez Garcia ([Youtube](https://www.youtube.com/channel/UC4f0gCOgv_
 
 ### Ilustración
 * Kenney ([Web](https://kenney.nl/))
-* Hektor Peña ([Web]()) : Logo FuryGames
+* Hektor Peña: Logo FuryGames
 * Monk ([OpenGameArt](https://opengameart.org/users/monk))
 * Buch ([OpenGameArt](https://opengameart.org/users/buch))
 * nicolasnm ([OpenGameArt](https://opengameart.org/users/nickolasnm))
