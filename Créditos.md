@@ -14,12 +14,13 @@ Juan Alberto Lopez Garcia ([Youtube](https://www.youtube.com/channel/UC4f0gCOgv_
 ## Assets de terceros
 
 ### Ilustración
-* Kenney ([Web](https://kenney.nl/))
-* Hektor Peña ([Web](https://hektor.com.mx/)) : Logo FuryGames
-* Monk ([OpenGameArt](https://opengameart.org/users/monk))
-* Buch ([OpenGameArt](https://opengameart.org/users/buch))
-* nicolasnm ([OpenGameArt](https://opengameart.org/users/nickolasnm))
-* Scorpio ([OpenGameArt](https://opengameart.org/users/skorpio))
+* Kenney ([Web](https://kenney.nl/)) : Ambient, players, etc.
+* Hektor Peña ([Web](https://hektor.com.mx/)) : Logo FuryGames.
+* Monk ([OpenGameArt](https://opengameart.org/users/monk)) : Hud bars.
+* Buch ([OpenGameArt](https://opengameart.org/users/buch)) : UI, Slots, etc.
+* nicolasnm ([OpenGameArt](https://opengameart.org/users/nickolasnm)) : Robot avatar.
+* Scorpio ([OpenGameArt](https://opengameart.org/users/skorpio)) : Robots, etc.
+* craftpixnet ([OpenGameArt](https://opengameart.org/users/craftpixnet)) : Items, etc.
 
 ### Música
 * Remaxim ([OpenGameArt](https://opengameart.org/users/remaxim))
