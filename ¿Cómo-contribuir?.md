@@ -16,11 +16,14 @@ Aunque no se descarta la posibilidad de utilizar otros tipos de gráficos más p
 
 ## Modelado 3D
 
-El modelado 3D no esta descartado, pero se puede usar en pequeñas cosas como por ejemplo en la pantalla de carga del juego se podrán poner un modelo con un texto. Algo así como lo que hace el juego Skyrim. También en el HUD se puede poner la cara de los personajes y podría ser en 3D. Si usted tiene alguna otra idea de como implementar 3D en este tipo de juegos, puede hacerlo saber. 
+De momento el modelado 3D esta descartado :(
 
 ## Música
 
-_Todavía hay que definir el estilo de música y etc. Se requieren Músicos_
+En el juego hay dos factores que influyen en la música. Uno es la presencia de sentimientos humanos (normalmente temas sentimentales) y otra es el avance tecnológico. De momento se eligieron estos dos temas para poner en el juego, pero aún falta más música:
+
+* https://opengameart.org/content/town-theme
+* https://opengameart.org/content/music-dark-electronicrocksci-fi-rock-clearside-siste-viator
 
 ## Libreto o historia
 
