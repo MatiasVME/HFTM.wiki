@@ -6,6 +6,9 @@ Matías Muñoz Espinoza ([Github](https://github.com/MatiasVME) - [Twitter](http
 * Programador
 * Diseño del videojuego
 
+César León
+* Programador
+
 ## Ayuda secundaria
 
 Juan Alberto Lopez Garcia ([Youtube](https://www.youtube.com/channel/UC4f0gCOgv_pbXlq9as_bouw) - [Web](https://nadie.000webhostapp.com/) - [SoundCloud](https://soundcloud.com/clon-art-zion) - [Fanpage](https://www.facebook.com/N-a-D-I-E-%E8%AA%B0%E3%82%82-1543837822527058/))
