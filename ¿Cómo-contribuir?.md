@@ -33,7 +33,7 @@ La historia principal del juego se puede encontrar en [este archivo de google dr
 
 ## Programación
 
-El engine a utilizar es [Godot 3](https://godotengine.org/) el programador debe compilar Godot 3 en su última versión de desarrollo para poder trabajar en el proyecto.
+El engine a utilizar es [Godot 3](https://godotengine.org/) el programador debe usar la última versión de Godot 3 estable.
 
 Para la codificación se seguirán las [convenciones de la web official de Godot](http://docs.godotengine.org/en/latest/learning/scripting/gdscript/gdscript_styleguide.html).
 
